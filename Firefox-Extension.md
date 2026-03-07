@@ -16,7 +16,7 @@ Getting started with the Firefox extension is quite simple!
 
 ### Main function
 
-You can view the source code for the extension's main function [here](https://github.com/Tzahi12345/YoutubeDL-Material/blob/master/chrome-extension/background.js).
+You can view the source code for the extension's main function [here](https://github.com/voc0der/ytdl-material/blob/master/chrome-extension/background.js).
 
 Basically, it simply uses your browser's tab's URL to redirect you to a YoutubeDL-Material link that will start an automatic download.
 
@@ -24,7 +24,7 @@ As a result, the addon requires the `tabs` permission.
 
 ### Cookies
 
-The YoutubeDL-Material link the addon uses is stored in the settings. These settings are stored using your browser's cookies. As a result, the addon requires the `storage` permission. View the settings JS code [here](https://github.com/Tzahi12345/YoutubeDL-Material/blob/master/chrome-extension/options.js), and HTML code [here](https://github.com/Tzahi12345/YoutubeDL-Material/blob/master/chrome-extension/options.html).
+The YoutubeDL-Material link the addon uses is stored in the settings. These settings are stored using your browser's cookies. As a result, the addon requires the `storage` permission. View the settings JS code [here](https://github.com/voc0der/ytdl-material/blob/master/chrome-extension/options.js), and HTML code [here](https://github.com/voc0der/ytdl-material/blob/master/chrome-extension/options.html).
 
 ### Android
 

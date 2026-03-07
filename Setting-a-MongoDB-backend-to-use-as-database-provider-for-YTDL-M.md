@@ -23,4 +23,4 @@ like MongoDBCompass (MongoDB's official database inspector and editor) to check 
 
 <hr>
 
-unRAID specific instructions also available! [Click here](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/unRAID#mongodb-database-setup)
+unRAID specific instructions also available! [Click here](https://github.com/voc0der/ytdl-material/wiki/unRAID#mongodb-database-setup)

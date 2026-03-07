@@ -22,7 +22,7 @@ The easiest way to test new code is to open the branch in a [GitHub Codespace](h
 
 1. First, make sure you have Node.js installed. You will need it to do both backend and frontend development.
 2. Install the Angular CLI: `npm install -g @angular/cli`. This will be immensely helpful in working with Angular.
-3. Clone the repository if you haven't already: `git clone https://github.com/Tzahi12345/YoutubeDL-Material.git`
+3. Clone the repository if you haven't already: `git clone https://github.com/voc0der/ytdl-material.git`
 
 ## Starting the frontend
 
@@ -77,7 +77,7 @@ That's all!
 
 ### TypeScript strings
 
-To properly translate strings that are defined in TypeScript, the [Select ICU](https://angular.io/guide/i18n#translate-alternate-expressions) must be used in the corresponding HTML. You can see where we do this in [settings.component.html](https://github.com/Tzahi12345/YoutubeDL-Material/blob/9cf4949c304e2559c1ae9fad557f93bf1d572adc/src/app/settings/settings.component.html)
+To properly translate strings that are defined in TypeScript, the [Select ICU](https://angular.io/guide/i18n#translate-alternate-expressions) must be used in the corresponding HTML. You can see where we do this in [settings.component.html](https://github.com/voc0der/ytdl-material/blob/9cf4949c304e2559c1ae9fad557f93bf1d572adc/src/app/settings/settings.component.html)
 
 ```
 <span i18n="Settings cancel and close button">{settingsAreTheSame + "", select, true {Close} false {Cancel}}</span>`

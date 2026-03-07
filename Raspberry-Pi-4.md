@@ -58,7 +58,7 @@ services:
 
 ## References
 
-* https://github.com/Tzahi12345/YoutubeDL-Material/issues/614#issuecomment-1142216713
+* https://github.com/voc0der/ytdl-material/issues/614#issuecomment-1142216713
 * https://jira.mongodb.org/browse/DOCS-14684
 * https://github.com/docker-library/mongo/issues/485
 * https://www.mongodb.com/community/forums/t/mongodb-5-0-cpu-intel-g4650-compatibility/116610

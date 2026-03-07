@@ -1,4 +1,4 @@
-See a list of config items and their [associated environment variables here](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Configuration#items).
+See a list of config items and their [associated environment variables here](https://github.com/voc0der/ytdl-material/wiki/Configuration#items).
 
 # ALLOW_CONFIG_MUTATIONS
 

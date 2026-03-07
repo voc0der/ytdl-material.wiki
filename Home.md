@@ -9,25 +9,25 @@ See the available pages below.
 ## Available pages
 
 ### General
-* [Configuration](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Configuration)
-* [Environment Variables](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Environment-Variables)
-* [API](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/API)
-* [Categories](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Categories)
-* [Archive](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Archive)
-* [Notifications](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Notifications)
-* [Contributing](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Contributing)
-* [Firefox Extension](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Firefox-Extension)
-* [Reverse Proxy Setup](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Reverse-Proxy-Setup)
-* [Translate](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Translate) (to create translations)
+* [Configuration](https://github.com/voc0der/ytdl-material/wiki/Configuration)
+* [Environment Variables](https://github.com/voc0der/ytdl-material/wiki/Environment-Variables)
+* [API](https://github.com/voc0der/ytdl-material/wiki/API)
+* [Categories](https://github.com/voc0der/ytdl-material/wiki/Categories)
+* [Archive](https://github.com/voc0der/ytdl-material/wiki/Archive)
+* [Notifications](https://github.com/voc0der/ytdl-material/wiki/Notifications)
+* [Contributing](https://github.com/voc0der/ytdl-material/wiki/Contributing)
+* [Firefox Extension](https://github.com/voc0der/ytdl-material/wiki/Firefox-Extension)
+* [Reverse Proxy Setup](https://github.com/voc0der/ytdl-material/wiki/Reverse-Proxy-Setup)
+* [Translate](https://github.com/voc0der/ytdl-material/wiki/Translate) (to create translations)
 
 ### MongoDB as backend for improved reliability and performance
-* [Setting a MongoDB backend](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Setting-a-MongoDB-backend-to-use-as-database-provider-for-YTDL-M)
-* [Update MongoDB to 8.x (current)](https://github.com/voc0der/YoutubeDL-Material/wiki/Update-MongoDB-to-8.x)
+* [Setting a MongoDB backend](https://github.com/voc0der/ytdl-material/wiki/Setting-a-MongoDB-backend-to-use-as-database-provider-for-YTDL-M)
+* [Update MongoDB to 8.x (current)](https://github.com/voc0der/ytdl-material/wiki/Update-MongoDB-to-8.x)
 
 ### Troubleshooting specific common errors
-* [Fixing 429 Errors](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Fixing-429-errors)
+* [Fixing 429 Errors](https://github.com/voc0der/ytdl-material/wiki/Fixing-429-errors)
 
 ### Environment specific Guides/Help
-* [Synology](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Synology)
-* [unRAID](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/unRAID)
-* [Raspberry Pi 4](https://github.com/Tzahi12345/YoutubeDL-Material/wiki/Raspberry-Pi-4)
+* [Synology](https://github.com/voc0der/ytdl-material/wiki/Synology)
+* [unRAID](https://github.com/voc0der/ytdl-material/wiki/unRAID)
+* [Raspberry Pi 4](https://github.com/voc0der/ytdl-material/wiki/Raspberry-Pi-4)

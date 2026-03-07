@@ -40,7 +40,7 @@ MongoDB 5.0+ requires AVX CPU support. Check if your system has it:
 grep avx /proc/cpuinfo | head -1
 ```
 
-If this returns **nothing**, see the [[AVX section](https://github.com/voc0der/YoutubeDL-Material/wiki/_new#avx-support)](#avx-support) below before continuing.
+If this returns **nothing**, see the [[AVX section](https://github.com/voc0der/ytdl-material/wiki/_new#avx-support)](#avx-support) below before continuing.
 
 ---
 

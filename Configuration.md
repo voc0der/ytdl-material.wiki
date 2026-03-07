@@ -1,6 +1,6 @@
 # Introduction
 
-The configuration is stored in `appdata` directory. It's a JSON file separated into several categories and defines behavior for the app. [See the latest version here.](https://github.com/Tzahi12345/YoutubeDL-Material/blob/master/backend/appdata/default.json).
+The configuration is stored in `appdata` directory. It's a JSON file separated into several categories and defines behavior for the app. [See the latest version here.](https://github.com/voc0der/ytdl-material/blob/master/backend/appdata/default.json).
 
 # Items
 
@@ -43,7 +43,7 @@ The configuration is stored in `appdata` directory. It's a JSON file separated i
 | Downloads manager enabled | enable_downloads_manager | ytdl_enable_downloads_manager | Enables download management page | true |
 | Allow quality select | allow_quality_select | ytdl_allow_quality_select | Allows changing quality of files (resolution/bitrate). Disabling this means it's always the best quality selected. | true |
 | Download only mode | download_only_mode | ytdl_download_only_mode | Playing videos is disabled, they can only be downloaded | false |
-| Enable public API | use_API_key | ytdl_use_api_key | Allows [YoutubeDL-Material's API](https://github.com/Tzahi12345/YoutubeDL-Material#api) to be utilized | false |
+| Enable public API | use_API_key | ytdl_use_api_key | Allows [YoutubeDL-Material's API](https://github.com/voc0der/ytdl-material#api) to be utilized | false |
 | Public API Key | API_key | ytdl_api_key | Key used to authenticate YoutubeDL-Material's API users | "" |
 | Use YouTube API | use_youtube_API | ytdl_use_youtube_api | Enables YT API use, currently only used for searching for videos through the URL bar | false |
 | Youtube API Key | youtube_API_key | ytdl_youtube_api_key | YT API Key ([instructions to generate](https://developers.google.com/youtube/v3/getting-started)) | "" |
