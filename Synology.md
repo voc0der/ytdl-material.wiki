@@ -1,7 +1,15 @@
-**This is just a short notice to all Synology users who may experience problems launching the application.**
+# Synology
 
-As found out in [this issue](https://github.com/voc0der/ytdl-material/issues/449#issuecomment-921386012) Synology users may want to consider unlocking all firewall settings for private IP.
-(or playing around with safe middlegrounds if possible - the writer of this page doesn't have a Synology NAS of their own, so ymmv!)
+If ytdl-material starts but you cannot reach the web UI/API from your LAN, Synology DSM firewall rules are a common cause.
 
-___
-If any further tips and guides for Synology become known to us we will update the page as they are brought to our attention. :)
+## Firewall fix (DSM)
+
+1. Open DSM `Control Panel` -> `Security` -> `Firewall`.
+2. Edit the active firewall profile for the interface your LAN clients use.
+3. Add an `Allow` rule for your LAN/private subnet (for example, your exact `192.168.x.0/24` range).
+4. Place that `Allow` rule above broader `Deny` rules.
+5. Apply changes and retest `http://<nas-ip>:<ytdl-port>`.
+
+If you use Docker bridge/macvlan networking, also allow the relevant Docker subnet.
+
+The original report behind this note is here: https://github.com/Tzahi12345/YoutubeDL-Material/issues/449#issuecomment-921386012
