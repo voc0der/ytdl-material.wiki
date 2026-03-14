@@ -4,6 +4,8 @@ Welcome to the ytdl-material wiki!
 
 This page is a work-in-progress, meaning it does not completely document the app's features. In the future, it will contain things from details on how to contribute to full setup instructions for every available platform.
 
+Note: official ARMv7 Docker image builds have been retired. Use amd64 / arm64 images or build locally for unsupported architectures.
+
 See the available pages below.
 
 ## Available pages
