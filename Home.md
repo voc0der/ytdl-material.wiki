@@ -26,6 +26,9 @@ See the available pages below.
 * [Setting a MongoDB backend](https://github.com/voc0der/ytdl-material/wiki/Setting-a-MongoDB-backend-to-use-as-database-provider-for-YTDL-M)
 * [Update MongoDB to 8.x (current)](https://github.com/voc0der/ytdl-material/wiki/Update-MongoDB-to-8.x)
 
+### Remote database migration
+* [Migrating between MongoDB and PostgreSQL](https://github.com/voc0der/ytdl-material/wiki/Migrating-between-MongoDB-and-PostgreSQL)
+
 ### Troubleshooting specific common errors
 * [Fixing 429 Errors](https://github.com/voc0der/ytdl-material/wiki/Fixing-429-errors)
 
