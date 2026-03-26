@@ -11,6 +11,7 @@ See the available pages below.
 ## Available pages
 
 ### General
+* [Features](https://github.com/voc0der/ytdl-material/wiki/Features)
 * [Configuration](https://github.com/voc0der/ytdl-material/wiki/Configuration)
 * [Environment Variables](https://github.com/voc0der/ytdl-material/wiki/Environment-Variables)
 * [API](https://github.com/voc0der/ytdl-material/wiki/API)
