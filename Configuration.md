@@ -1,6 +1,6 @@
 # Introduction
 
-The configuration is stored in `appdata` directory. It's a JSON file separated into several categories and defines behavior for the app. [See the latest version here.](https://github.com/voc0der/ytdl-material/blob/master/backend/appdata/default.json).
+The configuration is stored in `appdata` directory. It's a JSON file separated into several categories and defines behavior for the app. [See the latest version here.](https://github.com/voc0der/ytdl-material/blob/main/backend/appdata/default.json).
 
 # Items
 

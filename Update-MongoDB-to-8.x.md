@@ -40,7 +40,7 @@ MongoDB 5.0+ requires AVX CPU support. Check if your system has it:
 grep avx /proc/cpuinfo | head -1
 ```
 
-If this returns **nothing**, see the [[AVX section](https://github.com/voc0der/ytdl-material/wiki/_new#avx-support)](#avx-support) below before continuing.
+If this returns **nothing**, see the [AVX support](#avx-support) section below before continuing.
 
 ---
 
@@ -72,7 +72,7 @@ You should now see a line of CPU flags including `avx`.
 If you're genuinely on old hardware without AVX, you cannot run MongoDB 5.0+. Your options are:
 - Upgrade the hardware
 - Use a managed service like MongoDB Atlas
-- Consider a MongoDB-compatible alternative like [[FerretDB](https://www.ferretdb.io/)](https://www.ferretdb.io/)
+- Consider a MongoDB-compatible alternative like [FerretDB](https://www.ferretdb.io/)
 
 ---
 

@@ -1,5 +1,7 @@
-User @u0a1009 was so kind to share their iOS Shortcuts App workflow file with the rest of the community. :)
+# iOS Shortcut
 
-You can obtain the routine through [this link.](https://routinehub.co/shortcut/10283/)
+If you are using iOS, you can use a Shortcut to send a YouTube link to ytdl-material in just a couple of taps.
 
-Simply scan the QR code on the target page or open the page on your iOS device to start downloading on your iPhone or iPad! :)
+User @u0a1009 shared the Apple Shortcuts workflow file with the community. You can download the Shortcut from [RoutineHub](https://routinehub.co/shortcut/10283/).
+
+Open the RoutineHub page on your iPhone or iPad, or scan the QR code on that page, then import the Shortcut and configure it with the URL for your ytdl-material instance.
