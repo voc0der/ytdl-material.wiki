@@ -34,6 +34,7 @@ Use the sections below to jump into the available documentation.
 * [Migrating between MongoDB and PostgreSQL](https://github.com/voc0der/ytdl-material/wiki/Migrating-between-MongoDB-and-PostgreSQL)
 
 ### Troubleshooting
+* [Fixing 403 Errors](https://github.com/voc0der/ytdl-material/wiki/Fixing-403-errors) (including how to pin a YouTube client)
 * [Fixing 429 Errors](https://github.com/voc0der/ytdl-material/wiki/Fixing-429-errors)
 
 ### Environment-specific guides
